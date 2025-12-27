@@ -30,6 +30,3 @@ python image_classifier.py
 ## Conclusion
 
 This project demonstrates the practical application of CNNs in computer vision and image recognition tasks.
-
-If you want it **shorter** or **more technical**, tell me 👍
-
